@@ -4,9 +4,9 @@
     "0xf5d81a135f756ca16544e53c20fc20643ec3ad53": [
       {
         "coin": "BTC",
-        "size": -5.3536,
-        "entry_price": 59333.3,
-        "unrealized_pnl": 349.679762,
+        "size": 6.83751,
+        "entry_price": 58809.8,
+        "unrealized_pnl": 40.055696,
         "leverage": 3
       }
     ],
@@ -19,37 +19,37 @@
     "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00": [
       {
         "coin": "BTC",
-        "size": 177.98689,
-        "entry_price": 59244.9,
-        "unrealized_pnl": 4094.083722,
+        "size": 58.56505,
+        "entry_price": 58793.8,
+        "unrealized_pnl": 1381.554337,
         "leverage": 20
       }
     ],
     "0xff4cd3826ecee12acd4329aada4a2d3419fc463c": [],
-    "0x1f250df59a777d61cb8bd043c12970f3afe4f925": [
-      {
-        "coin": "BTC",
-        "size": -1000.0,
-        "entry_price": 59290.3,
-        "unrealized_pnl": 22391.58516,
-        "leverage": 40
-      }
-    ],
     "0x7b7f72a28fe109fa703eeed7984f2a8a68fedee2": [
       {
         "coin": "BTC",
-        "size": -1.54698,
-        "entry_price": 59310.5,
-        "unrealized_pnl": 65.815436,
+        "size": 24.70401,
+        "entry_price": 58732.9,
+        "unrealized_pnl": 2086.575623,
         "leverage": 20
+      }
+    ],
+    "0x1f250df59a777d61cb8bd043c12970f3afe4f925": [
+      {
+        "coin": "BTC",
+        "size": -1500.0,
+        "entry_price": 59140.5,
+        "unrealized_pnl": 483763.19369,
+        "leverage": 40
       }
     ],
     "0xfc667adba8d4837586078f4fdcdc29804337ca06": [
       {
         "coin": "BTC",
-        "size": 123.05156,
-        "entry_price": 59258.1,
-        "unrealized_pnl": 1215.55838,
+        "size": 170.5344,
+        "entry_price": 59217.0,
+        "unrealized_pnl": -68044.379922,
         "leverage": 20
       }
     ],
@@ -63,8 +63,8 @@
       {
         "coin": "BTC",
         "size": -1000.0,
-        "entry_price": 59326.8,
-        "unrealized_pnl": 58833.29055,
+        "entry_price": 58787.2,
+        "unrealized_pnl": -30701.47682,
         "leverage": 12
       }
     ]
@@ -80,8 +80,8 @@
     "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3": "#8位",
     "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00": "#9位",
     "0xff4cd3826ecee12acd4329aada4a2d3419fc463c": "#10位",
-    "0x1f250df59a777d61cb8bd043c12970f3afe4f925": "#11位",
-    "0x7b7f72a28fe109fa703eeed7984f2a8a68fedee2": "#12位",
+    "0x7b7f72a28fe109fa703eeed7984f2a8a68fedee2": "#11位",
+    "0x1f250df59a777d61cb8bd043c12970f3afe4f925": "#12位",
     "0xfc667adba8d4837586078f4fdcdc29804337ca06": "#13位",
     "0x5c9b84105d63f0c8ed35fd62f66d9b8c6800ce01": "#14位",
     "0xe357fa9fecb084f0303ff341b0bc55c89f2bb5ce": "#15位",
@@ -91,7 +91,7 @@
     "0xf84d8d3863043d578b17c1f76dded6655d1f05fc": "#19位",
     "0x04889bbfa46fcf754ba06b1ca6d3e83265dcd87d": "#20位"
   },
-  "long_ratio": 13.043604969061942,
-  "last_aggregate_bucket": "2026-11-26T08",
-  "last_run": "2026-11-29T03:55:17.975747+00:00"
+  "long_ratio": 9.441320795872995,
+  "last_aggregate_bucket": "2026-11-29T12",
+  "last_run": "2026-11-29T12:45:27.813711+00:00"
 }

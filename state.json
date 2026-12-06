@@ -4,9 +4,9 @@
     "0xf5d81a135f756ca16544e53c20fc20643ec3ad53": [
       {
         "coin": "BTC",
-        "size": -6.44449,
-        "entry_price": 44403.2,
-        "unrealized_pnl": -902.751897,
+        "size": -3.83244,
+        "entry_price": 45404.2,
+        "unrealized_pnl": 27.873737,
         "leverage": 3
       }
     ],
@@ -15,22 +15,14 @@
     "0x8c625ff57d8a4374784c7eff585dfdc42ccec974": [],
     "0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf": [],
     "0xdf9ea6ec3b7109935ccb4fb267e15ac1fb077ab1": [],
-    "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3": [
-      {
-        "coin": "BTC",
-        "size": -0.19412,
-        "entry_price": 44498.0,
-        "unrealized_pnl": -13.97664,
-        "leverage": 40
-      }
-    ],
+    "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3": [],
     "0xff4cd3826ecee12acd4329aada4a2d3419fc463c": [],
     "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00": [
       {
         "coin": "BTC",
-        "size": -1494.63642,
-        "entry_price": 43610.3,
-        "unrealized_pnl": -1434374.332185,
+        "size": -1267.80766,
+        "entry_price": 43954.6,
+        "unrealized_pnl": -1824861.278536,
         "leverage": 20
       }
     ],
@@ -38,18 +30,18 @@
     "0x7b7f72a28fe109fa703eeed7984f2a8a68fedee2": [
       {
         "coin": "BTC",
-        "size": -13.85817,
-        "entry_price": 44256.8,
-        "unrealized_pnl": -4339.197673,
+        "size": 5.76604,
+        "entry_price": 45415.0,
+        "unrealized_pnl": -121.328476,
         "leverage": 20
       }
     ],
     "0xfc667adba8d4837586078f4fdcdc29804337ca06": [
       {
         "coin": "BTC",
-        "size": -479.11588,
+        "size": -431.22909,
         "entry_price": 49946.5,
-        "unrealized_pnl": 2579800.252895,
+        "unrealized_pnl": 1967052.21134,
         "leverage": 20
       }
     ],
@@ -59,7 +51,7 @@
         "coin": "BTC",
         "size": 700.0,
         "entry_price": 44264.3,
-        "unrealized_pnl": 208330.78354,
+        "unrealized_pnl": 784430.78354,
         "leverage": 15
       }
     ],
@@ -91,7 +83,7 @@
     "0xf84d8d3863043d578b17c1f76dded6655d1f05fc": "#19位",
     "0x6355f7cf36b24044cd5b089a845113327d0ee58e": "#20位"
   },
-  "long_ratio": 25.981265251095493,
-  "last_aggregate_bucket": "2026-12-05T16",
-  "last_run": "2026-12-06T03:30:31.632920+00:00"
+  "long_ratio": 29.301491201720903,
+  "last_aggregate_bucket": "2026-12-06T12",
+  "last_run": "2026-12-06T12:24:53.961491+00:00"
 }

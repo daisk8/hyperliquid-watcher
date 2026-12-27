@@ -5,9 +5,9 @@
     "0xf5d81a135f756ca16544e53c20fc20643ec3ad53": [
       {
         "coin": "BTC",
-        "size": -0.55789,
-        "entry_price": 49961.8,
-        "unrealized_pnl": 1.584758,
+        "size": -1.10641,
+        "entry_price": 50199.8,
+        "unrealized_pnl": 21.9925,
         "leverage": 3
       }
     ],
@@ -18,9 +18,9 @@
     "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00": [
       {
         "coin": "BTC",
-        "size": -451.57612,
-        "entry_price": 49609.6,
-        "unrealized_pnl": -153679.404533,
+        "size": -646.10394,
+        "entry_price": 49806.3,
+        "unrealized_pnl": -240144.059462,
         "leverage": 20
       }
     ],
@@ -32,7 +32,7 @@
         "coin": "BTC",
         "size": -1.35369,
         "entry_price": 49135.0,
-        "unrealized_pnl": -1103.24712,
+        "unrealized_pnl": -1410.53475,
         "leverage": 20
       }
     ],
@@ -41,7 +41,7 @@
         "coin": "BTC",
         "size": 816.4123,
         "entry_price": 49445.6,
-        "unrealized_pnl": 410700.545744,
+        "unrealized_pnl": 597087.473834,
         "leverage": 40
       }
     ],
@@ -55,16 +55,16 @@
         "coin": "BTC",
         "size": 415.74181,
         "entry_price": 49836.6,
-        "unrealized_pnl": 46595.494517,
+        "unrealized_pnl": 141509.34974,
         "leverage": 25
       }
     ],
     "0xfc667adba8d4837586078f4fdcdc29804337ca06": [
       {
         "coin": "BTC",
-        "size": -141.99936,
-        "entry_price": 49536.7,
-        "unrealized_pnl": -58495.6526,
+        "size": -155.35526,
+        "entry_price": 49618.7,
+        "unrealized_pnl": -86723.51987,
         "leverage": 20
       }
     ]
@@ -91,7 +91,7 @@
     "0x04889bbfa46fcf754ba06b1ca6d3e83265dcd87d": "#19位",
     "0xfc667adba8d4837586078f4fdcdc29804337ca06": "#20位"
   },
-  "long_ratio": 67.41772565782155,
+  "long_ratio": 60.516192783049014,
   "last_aggregate_bucket": "2026-12-27T08",
-  "last_run": "2026-12-27T15:29:51.775228+00:00"
+  "last_run": "2026-12-27T19:57:00.117122+00:00"
 }

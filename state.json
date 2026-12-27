@@ -5,9 +5,9 @@
     "0xf5d81a135f756ca16544e53c20fc20643ec3ad53": [
       {
         "coin": "BTC",
-        "size": -1.10641,
-        "entry_price": 50199.8,
-        "unrealized_pnl": 21.9925,
+        "size": 6.79913,
+        "entry_price": 49129.0,
+        "unrealized_pnl": -34.219469,
         "leverage": 3
       }
     ],
@@ -18,9 +18,9 @@
     "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00": [
       {
         "coin": "BTC",
-        "size": -646.10394,
-        "entry_price": 49806.3,
-        "unrealized_pnl": -240144.059462,
+        "size": -560.14115,
+        "entry_price": 49714.3,
+        "unrealized_pnl": 330683.897771,
         "leverage": 20
       }
     ],
@@ -32,16 +32,16 @@
         "coin": "BTC",
         "size": -1.35369,
         "entry_price": 49135.0,
-        "unrealized_pnl": -1410.53475,
+        "unrealized_pnl": 14.90082,
         "leverage": 20
       }
     ],
     "0xf517639a8872e756ac98d3c65507d2ebc25cc032": [
       {
         "coin": "BTC",
-        "size": 816.4123,
-        "entry_price": 49445.6,
-        "unrealized_pnl": 597087.473834,
+        "size": 1103.12222,
+        "entry_price": 49499.0,
+        "unrealized_pnl": -413763.849747,
         "leverage": 40
       }
     ],
@@ -55,16 +55,16 @@
         "coin": "BTC",
         "size": 415.74181,
         "entry_price": 49836.6,
-        "unrealized_pnl": 141509.34974,
+        "unrealized_pnl": -294603.80895,
         "leverage": 25
       }
     ],
     "0xfc667adba8d4837586078f4fdcdc29804337ca06": [
       {
         "coin": "BTC",
-        "size": -155.35526,
-        "entry_price": 49618.7,
-        "unrealized_pnl": -86723.51987,
+        "size": -176.65339,
+        "entry_price": 49608.4,
+        "unrealized_pnl": 84867.426617,
         "leverage": 20
       }
     ]
@@ -91,7 +91,7 @@
     "0x04889bbfa46fcf754ba06b1ca6d3e83265dcd87d": "#19位",
     "0xfc667adba8d4837586078f4fdcdc29804337ca06": "#20位"
   },
-  "long_ratio": 60.516192783049014,
+  "long_ratio": 67.39356320669454,
   "last_aggregate_bucket": "2026-12-27T08",
-  "last_run": "2026-12-27T19:57:00.117122+00:00"
+  "last_run": "2026-12-27T23:24:43.202656+00:00"
 }

@@ -5,30 +5,22 @@
     "0xf5d81a135f756ca16544e53c20fc20643ec3ad53": [
       {
         "coin": "BTC",
-        "size": 4.27135,
-        "entry_price": 48486.6,
-        "unrealized_pnl": 18.776173,
+        "size": 2.59757,
+        "entry_price": 48179.9,
+        "unrealized_pnl": 18.356506,
         "leverage": 3
       }
     ],
     "0x399965e15d4e61ec3529cc98b7f7ebb93b733336": [],
     "0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf": [],
     "0xff4cd3826ecee12acd4329aada4a2d3419fc463c": [],
-    "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3": [
-      {
-        "coin": "BTC",
-        "size": 1.22365,
-        "entry_price": 48426.8,
-        "unrealized_pnl": 79.667941,
-        "leverage": 40
-      }
-    ],
+    "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3": [],
     "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00": [
       {
         "coin": "BTC",
-        "size": -467.79479,
-        "entry_price": 49522.9,
-        "unrealized_pnl": 482285.650855,
+        "size": -239.92628,
+        "entry_price": 48410.2,
+        "unrealized_pnl": 54047.532831,
         "leverage": 20
       }
     ],
@@ -38,9 +30,9 @@
     "0xf517639a8872e756ac98d3c65507d2ebc25cc032": [
       {
         "coin": "BTC",
-        "size": 1797.3273,
-        "entry_price": 49217.8,
-        "unrealized_pnl": -1304678.438872,
+        "size": 1598.53577,
+        "entry_price": 48999.7,
+        "unrealized_pnl": -1302486.288606,
         "leverage": 40
       }
     ],
@@ -49,7 +41,7 @@
         "coin": "BTC",
         "size": -1.35369,
         "entry_price": 49135.0,
-        "unrealized_pnl": 870.4329,
+        "unrealized_pnl": 1286.01573,
         "leverage": 20
       }
     ],
@@ -58,21 +50,13 @@
     "0xe4c6ae25959d7fc66cf2dd5965fb78c5e09c4048": [],
     "0x04dbde5c9d1e6a3239c8ff8ee3fca386a4a3c605": [],
     "0xeeb56331b6a250fe2dbc123f08bdb87aa9840464": [],
-    "0x04889bbfa46fcf754ba06b1ca6d3e83265dcd87d": [
-      {
-        "coin": "BTC",
-        "size": 415.74181,
-        "entry_price": 49836.6,
-        "unrealized_pnl": -557768.37468,
-        "leverage": 25
-      }
-    ],
+    "0x04889bbfa46fcf754ba06b1ca6d3e83265dcd87d": [],
     "0xfc667adba8d4837586078f4fdcdc29804337ca06": [
       {
         "coin": "BTC",
-        "size": -240.32457,
-        "entry_price": 49443.5,
-        "unrealized_pnl": 227969.932916,
+        "size": -271.38612,
+        "entry_price": 49263.6,
+        "unrealized_pnl": 293822.692885,
         "leverage": 20
       }
     ]
@@ -99,7 +83,7 @@
     "0x04889bbfa46fcf754ba06b1ca6d3e83265dcd87d": "#19位",
     "0xfc667adba8d4837586078f4fdcdc29804337ca06": "#20位"
   },
-  "long_ratio": 75.7696705597821,
+  "long_ratio": 75.74670128470987,
   "last_aggregate_bucket": "2026-12-27T08",
-  "last_run": "2026-12-28T02:59:40.893866+00:00"
+  "last_run": "2026-12-28T10:55:40.975247+00:00"
 }

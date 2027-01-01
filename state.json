@@ -5,9 +5,9 @@
     "0xf5d81a135f756ca16544e53c20fc20643ec3ad53": [
       {
         "coin": "BTC",
-        "size": 2.41553,
-        "entry_price": 49224.6,
-        "unrealized_pnl": 157.876622,
+        "size": -2.30871,
+        "entry_price": 49549.3,
+        "unrealized_pnl": 206.327113,
         "leverage": 3
       }
     ],
@@ -18,9 +18,9 @@
     "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00": [
       {
         "coin": "BTC",
-        "size": -579.47725,
-        "entry_price": 49636.7,
-        "unrealized_pnl": 200918.036399,
+        "size": -670.86645,
+        "entry_price": 49532.2,
+        "unrealized_pnl": 49113.096478,
         "leverage": 20
       }
     ],
@@ -32,16 +32,16 @@
         "coin": "BTC",
         "size": 1320.41257,
         "entry_price": 49534.4,
-        "unrealized_pnl": -322722.604732,
+        "unrealized_pnl": -99572.880402,
         "leverage": 40
       }
     ],
     "0x7b7f72a28fe109fa703eeed7984f2a8a68fedee2": [
       {
         "coin": "BTC",
-        "size": 21.35981,
-        "entry_price": 49233.7,
-        "unrealized_pnl": 1200.932226,
+        "size": 6.60913,
+        "entry_price": 49418.9,
+        "unrealized_pnl": 264.634145,
         "leverage": 20
       }
     ],
@@ -53,18 +53,18 @@
     "0xfc667adba8d4837586078f4fdcdc29804337ca06": [
       {
         "coin": "BTC",
-        "size": -371.37575,
+        "size": -366.37575,
         "entry_price": 49369.7,
-        "unrealized_pnl": 29576.169154,
+        "unrealized_pnl": -34901.146891,
         "leverage": 20
       }
     ],
     "0x31dea2516beee92135b96f464eeec3cf292a13f2": [
       {
         "coin": "BTC",
-        "size": -4.42171,
-        "entry_price": 49324.6,
-        "unrealized_pnl": 152.762264,
+        "size": -7.30115,
+        "entry_price": 49526.4,
+        "unrealized_pnl": 448.40066,
         "leverage": 20
       }
     ]
@@ -91,7 +91,7 @@
     "0xfc667adba8d4837586078f4fdcdc29804337ca06": "#19位",
     "0x31dea2516beee92135b96f464eeec3cf292a13f2": "#20位"
   },
-  "long_ratio": 58.45661061452697,
+  "long_ratio": 55.90110655252367,
   "last_aggregate_bucket": "2026-12-31T16",
-  "last_run": "2027-01-01T02:26:11.865101+00:00"
+  "last_run": "2027-01-01T09:58:10.994669+00:00"
 }
